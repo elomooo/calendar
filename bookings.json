@@ -1,0 +1,26 @@
+[
+    {
+        "date": "2026-06-17",
+        "client": "Петро Наталя",
+        "phone": "0971615009",
+        "location": "Літепло",
+        "package": "Ввіідео стандарт",
+        "price": "650"
+    },
+    {
+        "wedding_date": "2026-06-18",
+        "bride_name": "люба",
+        "groom_name": "маркіян",
+        "location": "Едельвейс",
+        "total_price": "1500",
+        "photo_package": "стандарт",
+        "photo_price": "600",
+        "video_package": "фулл",
+        "video_price": "900",
+        "deposit": "200",
+        "remaining_payment": "1300",
+        "bride_phone": "0986655777",
+        "groom_phone": "0987766555",
+        "comment": "Від мрії"
+    }
+]
